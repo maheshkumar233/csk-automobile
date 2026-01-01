@@ -1,0 +1,21 @@
+{
+  "name": "CSK Automobile Portal",
+  "short_name": "CSK Auto",
+  "description": "Workshop Management System for CSK Automobile",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/192/192415.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/512/512348.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
